@@ -8,9 +8,16 @@
   </url>
   <url>
     <loc>https://coparentingsg.org/case-studies.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <!-- Special Needs & Neurodiversity -->
+  <url>
+    <loc>https://coparentingsg.org/case-study-special-needs-neurodivergent.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <!-- Singaporeans with Kids in SG -->
   <url>

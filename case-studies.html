@@ -315,6 +315,7 @@
     .pill-sg-overseas { background-color: #EDE9FE; color: #6D28D9; border: 1px solid #DDD6FE; }
     .pill-expat-local { background-color: #E0F2FE; color: #0369A1; border: 1px solid #BAE6FD; }
     .pill-expat-overseas { background-color: #FEF3C7; color: #92400E; border: 1px solid #FDE68A; }
+    .pill-special-needs { background-color: #EDE9FE; color: #6D28D9; border: 1px solid #DDD6FE; }
 
     .case-segment-tag {
       font-size: 11px;
@@ -449,6 +450,7 @@
         <li><a href="index.html#founder">About Founder</a></li>
         <li><a href="index.html#activities">Weekend Activities</a></li>
         <li><a href="case-studies.html" style="color:var(--color-primary); font-weight:700;">Case Studies</a></li>
+        <li><a href="case-study-special-needs-neurodivergent.html" style="color:#7C3AED; font-weight:700;">Special Needs</a></li>
         <li><a href="index.html#planner">Parenting Plan</a></li>
         <li><a href="index.html#faq">Questions & Answers</a></li>
         <li><a href="index.html#resources">Singapore Resources</a></li>
@@ -475,7 +477,10 @@
       <div class="segment-bar">
         <span class="segment-label">Filter by Profile:</span>
         <button class="segment-tab active" onclick="filterSegment('all', this)">
-          All Case Studies <span class="segment-count">6</span>
+          All Case Studies <span class="segment-count">7</span>
+        </button>
+        <button class="segment-tab" onclick="filterSegment('special-needs', this)">
+          🧠 Special Needs & Neurodiversity <span class="segment-count">1</span>
         </button>
         <button class="segment-tab" onclick="filterSegment('sg-local', this)">
           🇸🇬 Singaporeans with Kids in SG <span class="segment-count">3</span>
@@ -497,6 +502,28 @@
   <section class="section-studies">
     <div class="container">
       <div class="studies-grid" id="studies-container">
+
+        <!-- Case: Special Needs & Neurodiversity (Featured) -->
+        <div class="case-card" data-segment="special-needs" style="border-color:#DDD6FE; background:linear-gradient(180deg, #FAF5FF 0%, #FFFFFF 100%);">
+          <div>
+            <div class="case-header-row">
+              <span class="case-pill pill-special-needs">Autism, ADHD & Special Needs</span>
+              <span class="case-segment-tag" style="color:#7C3AED; font-weight:700;">Clinical & Dual-Home Protocol</span>
+            </div>
+            <h2 class="case-title" style="color:#581C87;">Co-Parenting Neurodivergent Children: Sensory Transitions, Therapy Funding & SPED Schooling</h2>
+            <p class="case-excerpt">
+              Practical, child-centred blueprints for separated parents raising kids on the autism spectrum, with ADHD, or developmental delays in Singapore. Covers sensory mirroring, KKH clinical benchmarks, EIPIC/CDA drawdown waterfalls, and neutral school handovers.
+            </p>
+            <div class="case-meta">
+              <div><strong>Profile:</strong> Children with ASD, ADHD, GDD & Sensory Sensitivities</div>
+              <div><strong>Disputes:</strong> Transition meltdowns, $3k/mo private therapy vs CDA, SPED vs mainstream P1</div>
+              <div><strong>Framework:</strong> Dual-Home Sensory Mirroring, Therapy Escrow & Neutral Transition Buffers</div>
+            </div>
+          </div>
+          <a href="case-study-special-needs-neurodivergent.html" class="btn btn-primary" style="width:100%; text-align:center; background-color:#7C3AED; border:none; box-shadow:0 4px 14px rgba(124,58,237,0.25);">
+            Read Special Needs Case Studies →
+          </a>
+        </div>
 
         <!-- Case 1: SG Local (Holidays) -->
         <div class="case-card" data-segment="sg-local">
@@ -683,6 +710,7 @@
             <li><a href="index.html#about">About the Initiative</a></li>
             <li><a href="index.html#founder">About Founder</a></li>
             <li><a href="case-studies.html">Case Studies Directory</a></li>
+            <li><a href="case-study-special-needs-neurodivergent.html">Special Needs Case Study</a></li>
             <li><a href="index.html#planner">Parenting Plan Checklist</a></li>
             <li><a href="index.html#resources">Singapore Directory</a></li>
           </ul>
